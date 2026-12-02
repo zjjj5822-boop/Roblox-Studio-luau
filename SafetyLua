@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Not Found</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d1117;
+            color: white;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 90px;
+            color: #58a6ff;
+        }
+
+        h2 {
+            margin: 10px 0;
+        }
+
+        p {
+            color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>404</h1>
+        <h2>Not Found</h2>
+        <p>The requested resource could not be found.</p>
+    </div>
+</body>
+</html>
